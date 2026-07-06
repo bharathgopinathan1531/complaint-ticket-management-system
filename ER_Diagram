@@ -1,0 +1,38 @@
++----------------------+
+                 |       USERS          |
+                 +----------------------+
+                 | id (PK)              |
+                 | username             |
+                 | email                |
+                 | password             |
+                 | role                 |
+                 +----------+-----------+
+                            |
+                            | assigned_agent_id
+                            |
+                            |
+                 +----------v-----------+
+                 |      TICKETS         |
+                 +----------------------+
+                 | id (PK)              |
+                 | customer_id (FK)     |
+                 | assigned_agent_id(FK)|
+                 | title                |
+                 | description          |
+                 | priority             |
+                 | category             |
+                 | status               |
+                 +----------+-----------+
+                            ^
+                            |
+                            | customer_id
+                            |
+                 +----------+-----------+
+                 |     CUSTOMERS        |
+                 +----------------------+
+                 | id (PK)              |
+                 | name                 |
+                 | email                |
+                 | phone                |
+                 | address              |
+                 +----------------------+
